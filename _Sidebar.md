@@ -5,7 +5,7 @@
 
  [Forte](#)	 
 
- [Structure](#)	 
+ [Organizational Structure](#)	 
 
 ### Project Management
  [Terminology](#)	 
