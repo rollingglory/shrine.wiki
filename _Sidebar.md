@@ -1,27 +1,30 @@
 ### Rolling Glory
- [Vision](#)	 
+ Vision
 
- [Values](#)	 
+ Values
 
- [Forte](#)	 
+ Forte
 
- [Organizational Structure](#)	 
+ Organizational Structure
 
 ### Project Management
  [Terminology](Project-Management-Terminology)	 
 
- [Proofhub]
+ Proofhub
 
  [Rolling Tasker](Rolling-Tasker)	 
 
 ### Design System
- [Web Design System](#)	 
+ Web Design System
 
 ### Engineering
-[Git Best Practice](#)	 
+Git Best Practice
 
-[Web Dev Coding Convention](#)	 
+Web Dev Coding Convention
 
-[Android Coding Convention](#)	 
+[Web RGBase](https://github.com/rollingglory/web-rgbase)	 
 
-[Web RGBase](#)	 
+[Android Coding Convention](https://github.com/rollingglory/android-guidelines)	 
+
+[Android RGBase](https://github.com/rollingglory/android-rgbase)	 
+
