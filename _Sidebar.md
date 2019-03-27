@@ -1,4 +1,4 @@
-# Rolling Glory
+### Rolling Glory
  [Vision](#)	 
 
  [Values](#)	 
@@ -7,17 +7,17 @@
 
  [Structure](#)	 
 
-# Project Management
+### Project Management
  [Terminology](#)	 
 
  [Proofhub](#)	 
 
  [Rolling Tasker](Rolling-Tasker)	 
 
-# Design System
+### Design System
  [Web Design System](#)	 
 
-# Engineering
+### Engineering
 [Git Best Practice](#)	 
 
 [Web Dev Coding Convention](#)	 
