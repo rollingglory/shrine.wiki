@@ -8,9 +8,9 @@
  [Organizational Structure](#)	 
 
 ### Project Management
- [Terminology](#)	 
+ [Terminology](Project-Management-Terminology)	 
 
- [Proofhub](#)	 
+ [Proofhub]
 
  [Rolling Tasker](Rolling-Tasker)	 
 
