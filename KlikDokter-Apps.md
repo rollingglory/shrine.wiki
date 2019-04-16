@@ -117,10 +117,25 @@ https://chat.klikdokter.com/
 ## SOP of creating app for testing/release purpose
 
 *** Testing
-If the apk (android) or testflight (iOS) is for testing purpose, below is the setting must be followed.
+If the apk (android) or testflight (iOS) is for testing purpose, here is the rules that must be followed.
 
-| No. | System                        | Environment                | Notes                                      |
-|-----|:-----------------------------:|:--------------------------:|-------------------------------------------:|
-|  1  |     Chat                      |Production/Staging          |It could be production or staging, depends on PM or client’s instruction.|
-|  2  |     Chat                      |                            |                                            |
-***
+| No. | System                        | Environment                | Notes                                              |
+|-----|:-----------------------------:|:--------------------------:|---------------------------------------------------:|     
+|  1  |     Chat                      |Staging                     |-|
+|  2  |     Article and Spesialis     |  Production                | -                                           |
+|  3  | Insider                       | Klikdoktertest             |Klikdoktertest is our testing environment in Insider |
+|  4  | Firebase                      |For iOS, use Klikdokter Test iOS | Every time we create new testflight version, dSysms file in Firebase must be updated, so that the bugs can be tracked in the Crashlytic.This rule is applied for both testing and release purpose. |
+|  5  | Firebase                      |For Android,use KlikDokter for Android | For Android, since there is no separation firebase setting for staging and production in Android, hence usually no need to change firebase setting for both testing or release purpose. |
+|  6  | Direktori Dokter and Rumah Sakit | Staging         |   -                                                 |
+
+### Release
+If the apk (android) or testflight (iOS) is for testing purpose, here is the rules that must be followed.
+
+| No. | System                        | Environment                | Notes                                              |
+|-----|:-----------------------------:|:--------------------------:|---------------------------------------------------:|     
+|  1  |     Chat                      |Production                     |-|
+|  2  |     Article and Spesialis     |  Production                | -                                           |
+|  3  | Insider                       | Klikdokter             |Klikdokter is our production environment in Insider |
+|  4  | Firebase                      |For iOS, use Klikdokter Test iOS | Every time we create new testflight version, dSysms file in Firebase must be updated, so that the bugs can be tracked in the Crashlytic.This rule is applied for both testing and release purpose. |
+|  5  | Firebase                      |For Android,use KlikDokter for Android | For Android, since there is no separation firebase setting for staging and production in Android, hence usually no need to change firebase setting for both testing or release purpose. |
+|  6  | Direktori Dokter and Rumah Sakit | Production        |   -                                                 |
