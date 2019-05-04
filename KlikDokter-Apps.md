@@ -1,15 +1,28 @@
 ## Project Overview
 ### KlikDokter Apps Description
 
-KlikDokter Apps is a mobile application providing medical and health services to medical and public audiences.
+KlikDokter is a project which create mobile applications providing medical and health services to medical and public audiences. It has 3 products maintained by RGB
+
+1. KlikDokter Apps 
+
+This apps is dedicated for public audiences, so that we are able to chat with doctors
 
 Main Features:
 * 24 Hours Live Chat/Topic Chat
-* Articles that contain certain health topics
+* Health articles
 * Health Tools (fertility and pregnancy)
+* Hospital and Doctor Directory
 * Prescription
 
+2. KlikDokter for Doctor
 
+This app is made for doctor, so that they are able to reply the chat from patients.
+
+Main Features:
+* 24 Hours Live Chat/Topic Chat
+* Prescription
+
+3. Content Management System for Chat
 
 ### The Clients/ Product Owner
 
