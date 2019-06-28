@@ -4,6 +4,23 @@ Goal of this document is standardize:
 1. how a client should request that resources be fetched or modified
 1. how a server should respond to those requests, how JSON response from REST API should be formatted
 
+Example
+```
+{
+  "data": {
+    "type": "articles",
+    "id": "1",
+    "attributes": {
+      "title": "JSON API Specification",
+      "body": "Goal of this document is standardize how a client should request that resources be fetched or modified
+and how a server should respond to those requests, how JSON response from REST API should be formatted",
+      "createdAt": "2015-05-22T14:56:29.000Z",
+      "updatedAt": "2015-05-22T14:56:28.000Z"
+    }
+  }
+}
+```
+
 ## References 
 
 We are not reinventing the wheels. We adopt (_partially, just the basic and appropriate for our work_) from [jsonapi.org](http://jsonapi.org). 
