@@ -18,7 +18,7 @@
  Web Design System
 
 ### Engineering
-Git Best Practice
+[Git Best Practice](https://github.com/rollingglory/shrine/wiki/Git-Best-Practice)
 
 [JSON API Specification](https://github.com/rollingglory/shrine/wiki/JSON-API-Specification)
 
