@@ -22,7 +22,7 @@ Git Best Practice
 
 [JSON API Specification](https://github.com/rollingglory/shrine/wiki/JSON-API-Specification)
 
-JavaScript Coding Convention
+[JavaScript Coding Convention](https://github.com/rollingglory/shrine/wiki/JavaScript-Coding-Convention)
 
 PHP Coding Convention
 
