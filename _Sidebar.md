@@ -20,11 +20,16 @@
 ### Engineering
 Git Best Practice
 
-Web Dev Coding Convention
+[JSON API Specification](https://github.com/rollingglory/shrine/wiki/JSON-API-Specification)
+
+JavaScript Coding Convention
+
+PHP Coding Convention
+
+[Android Coding Convention](https://github.com/rollingglory/android-guidelines)	 
 
 [Web RGBase](https://github.com/rollingglory/web-rgbase)	 
 
-[Android Coding Convention](https://github.com/rollingglory/android-guidelines)	 
 
 [Android RGBase](https://github.com/rollingglory/android-rgbase)	 
 
