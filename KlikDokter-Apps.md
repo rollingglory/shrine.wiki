@@ -106,25 +106,20 @@ Everytime we have completed the development iteration and the build is released,
 ### Direktori Rumah Sakit & Dokter
 
 * Staging
-http://cinnamon.karsalintasbuwana.com/api/klikdokter/
+
 
 * Production
-https://cinnamon.karyahastadinamika.com:8473/klikdokter/
 
 ### CMS Chat
 * Staging
-https://kd-chat.dev.rollingglory.com/
 
 * Production
- https://chat.klikdokter.com/
+ 
 
 ### Chat 
 * Zopim
-https://chat2.klikdokter.com/api/
 
 * Qiscus
-https://chat.klikdokter.com/
-
 
 
 ## SOP of creating app for testing/release purpose
