@@ -80,6 +80,11 @@ Setelah semua proses sudah beres, semua item dihapus dari database.
 
 ### 5. Don't use a period (.) at the end of the subject
 
+### 6. Don't use emoji in your commit message
+
+"git gak dipake buat chattingan mas parkun" 
+~ some devops engineer to some front end developer, circa 2019
+
 ## When to Commit
 
 Partially refers to [this link](https://www.git-tower.com/blog/version-control-best-practices/)
