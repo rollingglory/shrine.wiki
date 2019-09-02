@@ -82,8 +82,8 @@ Setelah semua proses sudah beres, semua item dihapus dari database.
 
 ### 7. Don't use emoji in your commit message
 
-"git gak dipake buat chattingan mas parkun" 
-_~ some devops engineer to some front end developer, circa 2019_
+`git gak dipake buat chattingan mas parkun`
+_ ~ some devops engineer to some front end developer, circa 2019_
 
 ## When to Commit
 
