@@ -76,14 +76,14 @@ Jika sebelumnya sudah ada file dengan nama yang sama, tulis ulang file tersebut.
 Setelah semua proses sudah beres, semua item dihapus dari database.
 ```
 
-### 4. Capitalize the first char in subject
+### 5. Capitalize the first char in subject
 
-### 5. Don't use a period (.) at the end of the subject
+### 6. Don't use a period (.) at the end of the subject
 
-### 6. Don't use emoji in your commit message
+### 7. Don't use emoji in your commit message
 
 "git gak dipake buat chattingan mas parkun" 
-~ some devops engineer to some front end developer, circa 2019
+*~ some devops engineer to some front end developer, circa 2019*
 
 ## When to Commit
 
